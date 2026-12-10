@@ -77,17 +77,114 @@
         </div>
       </div>
     </section>
+    
+<section class="section container" id="projects">
+  <div class="section-heading">
+    <p class="section-label">03 / SELECTED WORK</p>
+    <h2>Practical QA <span class="muted-heading">projects.</span></h2>
+    <p class="section-intro">Hands-on QA projects demonstrating manual testing, API testing, test automation, and eCommerce quality practices.</p>
+  </div>
 
-    <section class="section container" id="projects">
-      <div class="section-heading"><p class="section-label">03 / SELECTED WORK</p><h2>Practical QA <span class="muted-heading">projects.</span></h2><p class="section-intro">Demonstration case studies designed to show how I approach common software testing challenges.</p></div>
-      <div class="project-grid">
-        <article class="project-card project-featured"><div class="project-top"><span class="project-type">MANUAL TESTING</span><span class="project-number">01</span></div><div class="project-art art-commerce"><div class="browser-bar"><i></i><i></i><i></i><span>store.example</span></div><div class="mock-store"><div class="mock-sidebar"></div><div class="mock-products"><b></b><b></b><b></b></div><div class="mock-cart">CART <strong>03</strong></div></div></div><h3>eCommerce checkout validation</h3><p>Test design for cart, coupons, shipping, tax, payment outcomes, order confirmation, and recovery paths.</p><div class="project-tags"><span>Test design</span><span>Regression</span><span>Checkout</span></div><a href="#manual-case-study" class="project-link">View case study <span>↗</span></a></article>
-        <article class="project-card"><div class="project-top"><span class="project-type">API TESTING</span><span class="project-number">02</span></div><div class="project-art art-api"><div class="api-window"><div class="api-line"><b>GET</b><span>/api/products</span></div><div class="api-code"><i></i><i></i><i></i><i></i><i></i></div><div class="api-response"><span>200 OK</span><span>application/json</span></div></div></div><h3>REST API test collection</h3><p>Example checks for response codes, schema, required fields, authentication, and invalid requests.</p><div class="project-tags"><span>Postman</span><span>REST</span><span>JSON</span></div><a href="#api-case-study" class="project-link">View case study <span>↗</span></a></article>
-        <article class="project-card"><div class="project-top"><span class="project-type">AUTOMATION</span><span class="project-number">03</span></div><div class="project-art art-code"><div class="code-window"><div><em>test</em><span>('add item to cart', async ({ page }) =&gt; {</span></div><div class="indent"><i>await</i> page.goto('/products');</div><div class="indent"><i>await</i> page.getByRole(...).click();</div><div class="indent"><i>await</i> expect(...).toBeVisible();</div><div><span>});</span></div></div></div><h3>Playwright UI smoke suite</h3><p>Starter automation scenarios for login, product search, add-to-cart, and key checkout checkpoints.</p><div class="project-tags"><span>Playwright</span><span>JavaScript</span><span>UI testing</span></div><a href="#automation-case-study" class="project-link">View case study <span>↗</span></a></article>
-        <article class="project-card"><div class="project-top"><span class="project-type">COMMERCE QA</span><span class="project-number">04</span></div><div class="project-art art-sfcc"><div class="sfcc-panel"><div class="sfcc-sidebar"><b></b><i></i><i></i><i></i></div><div class="sfcc-main"><span>COMMERCE OPERATIONS</span><b></b><b></b><div><i></i><i></i><i></i></div></div></div></div><h3>SFCC commerce test scenarios</h3><p>Sample coverage for PLP, PDP, pricing, promotions, Business Manager configuration, jobs, and integrations.</p><div class="project-tags"><span>SFCC</span><span>B2B / B2C</span><span>eCommerce</span></div><a href="#sfcc-case-study" class="project-link">View case study <span>↗</span></a></article>
+  <div class="project-grid">
+
+    <article class="project-card project-featured">
+      <div class="project-top">
+        <span class="project-type">MANUAL TESTING</span>
+        <span class="project-number">01</span>
       </div>
-      <p class="disclaimer-note">These are portfolio demonstration case studies, not claims of published client deliverables or measured production results. Supporting test artifacts can be added as they are completed.</p>
-    </section>
+      <div class="project-art art-commerce">
+        <div class="browser-bar"><i></i><i></i><i></i><span>store.example</span></div>
+        <div class="mock-store">
+          <div class="mock-sidebar"></div>
+          <div class="mock-products"><b></b><b></b><b></b></div>
+          <div class="mock-cart">CART <strong>03</strong></div>
+        </div>
+      </div>
+      <h3>eCommerce website manual testing</h3>
+      <p>Executed 34 manual test cases covering login, products, cart, checkout, order overview, and order confirmation using SauceDemo.</p>
+      <div class="project-tags">
+        <span>34 Test Cases</span>
+        <span>Regression</span>
+        <span>Test Reporting</span>
+      </div>
+      <a href="https://github.com/Kishan12109/ecomerce-manual-testing" target="_blank" rel="noopener noreferrer" class="project-link">View GitHub project <span>↗</span></a>
+    </article>
+
+    <article class="project-card">
+      <div class="project-top">
+        <span class="project-type">API TESTING</span>
+        <span class="project-number">02</span>
+      </div>
+      <div class="project-art art-api">
+        <div class="api-window">
+          <div class="api-line"><b>GET</b><span>/api/products</span></div>
+          <div class="api-code"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="api-response"><span>200 OK</span><span>application/json</span></div>
+        </div>
+      </div>
+      <h3>eCommerce REST API testing</h3>
+      <p>Tested DummyJSON APIs using Postman, including products, carts, authentication, positive and negative scenarios, and automated response assertions.</p>
+      <div class="project-tags">
+        <span>Postman</span>
+        <span>REST API</span>
+        <span>65 Assertions</span>
+      </div>
+      <a href="https://github.com/Kishan12109/ecomerce-manual-testing" target="_blank" rel="noopener noreferrer" class="project-link">View GitHub project <span>↗</span></a>
+    </article>
+
+    <article class="project-card">
+      <div class="project-top">
+        <span class="project-type">AUTOMATION</span>
+        <span class="project-number">03</span>
+      </div>
+      <div class="project-art art-code">
+        <div class="code-window">
+          <div><em>test</em><span>('add item to cart', async ({ page }) =&gt; {</span></div>
+          <div class="indent"><i>await</i> page.goto('/products');</div>
+          <div class="indent"><i>await</i> page.getByRole(...).click();</div>
+          <div class="indent"><i>await</i> expect(...).toBeVisible();</div>
+          <div><span>});</span></div>
+        </div>
+      </div>
+      <h3>Playwright UI smoke suite</h3>
+      <p>Demonstration automation scenarios for login, product search, add-to-cart, and key checkout checkpoints.</p>
+      <div class="project-tags">
+        <span>Playwright</span>
+        <span>JavaScript</span>
+        <span>UI testing</span>
+      </div>
+      <a href="#automation-case-study" class="project-link">View case study <span>↗</span></a>
+    </article>
+
+    <article class="project-card">
+      <div class="project-top">
+        <span class="project-type">COMMERCE QA</span>
+        <span class="project-number">04</span>
+      </div>
+      <div class="project-art art-sfcc">
+        <div class="sfcc-panel">
+          <div class="sfcc-sidebar"><b></b><i></i><i></i><i></i></div>
+          <div class="sfcc-main">
+            <span>COMMERCE OPERATIONS</span>
+            <b></b><b></b>
+            <div><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+      <h3>SFCC commerce test scenarios</h3>
+      <p>Demonstration coverage for PLP, PDP, pricing, promotions, Business Manager configuration, jobs, and integrations.</p>
+      <div class="project-tags">
+        <span>SFCC</span>
+        <span>B2B / B2C</span>
+        <span>eCommerce</span>
+      </div>
+      <a href="#sfcc-case-study" class="project-link">View case study <span>↗</span></a>
+    </article>
+
+  </div>
+
+  <p class="disclaimer-note">The manual and API testing projects link to hands-on demonstration work using SauceDemo and DummyJSON. Playwright and SFCC cards represent demonstration case studies, not claims of completed client projects.</p>
+</section>
 
     <section class="section section-soft" id="case-studies">
       <div class="container">
